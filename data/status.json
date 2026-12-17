@@ -1,6 +1,6 @@
 [
  {
-  "at": "2026-12-16 16:15",
+  "at": "2026-12-17 11:53",
   "count": 0,
   "error": null,
   "ok": true,
@@ -8,7 +8,7 @@
   "warning": "0 items: format changed?"
  },
  {
-  "at": "2026-12-16 16:16",
+  "at": "2026-12-17 11:53",
   "count": 5,
   "error": null,
   "ok": true,
@@ -16,23 +16,23 @@
   "warning": null
  },
  {
-  "at": "2026-12-16 16:18",
-  "count": 0,
-  "error": "ConnectTimeout: timed out",
-  "ok": false,
+  "at": "2026-12-17 11:53",
+  "count": 4,
+  "error": null,
+  "ok": true,
   "source": "pkp",
   "warning": null
  },
  {
-  "at": "2026-12-16 16:18",
+  "at": "2026-12-17 11:53",
   "count": 0,
-  "error": "ConnectError: [Errno 113] No route to host",
-  "ok": false,
+  "error": null,
+  "ok": true,
   "source": "amw",
   "warning": null
  },
  {
-  "at": "2026-12-16 16:18",
+  "at": "2026-12-17 11:53",
   "count": 0,
   "error": null,
   "ok": true,
