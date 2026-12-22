@@ -15,7 +15,7 @@
   "photo_url": "https://www.pkp.pl/investments/31786/95413_2%20%281%29.jpg",
   "raw_title": "Gdańsk, Elbląska 89/1",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-22",
   "price_history": [
    {
     "date": "2026-10-23",
@@ -50,7 +50,7 @@
   "photo_url": "https://www.pkp.pl/investments/31111/91729_2.jpg",
   "raw_title": "Gdańsk, Elbląska 89/2",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-22",
   "price_history": [
    {
     "date": "2026-10-23",
@@ -155,7 +155,7 @@
   "photo_url": "https://www.pkp.pl/investments/28913/73212_DSCN0418.JPG",
   "raw_title": "Gdynia, Osada Kolejowa 13/1",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-22",
   "price_history": [
    {
     "date": "2026-10-23",
@@ -197,7 +197,7 @@
   "photo_url": "https://www.pkp.pl/investments/29987/93606_IMG20260612154443.jpg",
   "raw_title": "Gdynia, Osada Kolejowa 13/14",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-22",
   "price_history": [
    {
     "date": "2026-10-23",
@@ -442,7 +442,7 @@
   "photo_url": null,
   "raw_title": "II publiczny przetarg ustny nieograniczony na sprzedaż lokalu mieszkalnego nr 1 położonego w budynku przy ul. Armii Krajowej 61 w Sopocie",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "price_history": [
    {
     "date": "2026-10-23",
@@ -477,7 +477,7 @@
   "photo_url": null,
   "raw_title": "Wykaz nieruchomości lokalowej położonej w Sopocie w budynku przy ul. Armii Krajowej 74 - przetarg nieograniczony",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "price_history": [
    {
     "date": "2026-10-23",
@@ -490,6 +490,41 @@
   "price_drop": false,
   "lat": 54.4391819,
   "lng": 18.5575839,
+  "market_gap_pct": null,
+  "market_basis": null,
+  "market_low_confidence": false,
+  "market_period": null,
+  "share": null
+ },
+ "um-sopot|fryderyka chopina 17/1a": {
+  "source": "um-sopot",
+  "source_id": "wykaz-60637",
+  "status": "planned",
+  "type": "flat",
+  "city": "Sopot",
+  "address": "ul. Fryderyka Chopina 17/1a",
+  "area_m2": null,
+  "start_price": null,
+  "deposit": null,
+  "auction_date": null,
+  "auction_kind": null,
+  "notice_url": "https://bip.sopot.pl/e,pobierz,get.html?id=60637",
+  "photo_url": null,
+  "raw_title": "Wykaz nieruchomości lokalowej położonej w Sopocie w budynku przy ul. Fryderyka Chopina 17 w celu zbycia w drodze przetargu",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "price_history": [
+   {
+    "date": "2026-12-22",
+    "status": "planned",
+    "start_price": null,
+    "auction_date": null,
+    "notice_url": "https://bip.sopot.pl/e,pobierz,get.html?id=60637"
+   }
+  ],
+  "price_drop": false,
+  "lat": 54.4417607,
+  "lng": 18.567051,
   "market_gap_pct": null,
   "market_basis": null,
   "market_low_confidence": false,
@@ -512,7 +547,7 @@
   "photo_url": null,
   "raw_title": "I publiczny przetarg ustny nieograniczony na sprzedaż lokalu mieszkalnego nr 3 położonego w budynku przy ul. Helskiej 9-11 (kl. 11) w Sopocie",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "price_history": [
    {
     "date": "2026-10-23",
@@ -547,7 +582,7 @@
   "photo_url": null,
   "raw_title": "Wykaz nieruchomości lokalowej położonej w Sopocie w budynku przy ul. Ignacego Paderewskiego 12 przeznaczonej do sprzedaży w przetargu",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "price_history": [
    {
     "date": "2026-12-18",
@@ -582,7 +617,7 @@
   "photo_url": null,
   "raw_title": "Przetarg ustny nieograniczony na sprzedaż lokalu mieszkalnego nr 2 w budynku przy Al. Niepodległości 851 w Sopocie",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "price_history": [
    {
     "date": "2026-10-23",
@@ -617,7 +652,7 @@
   "photo_url": null,
   "raw_title": "Przetarg ustny nieograniczony na sprzedaż lokalu mieszkalnego nr 4 w budynku przy Al. Niepodległości 851 w Sopocie",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "price_history": [
    {
     "date": "2026-10-23",
